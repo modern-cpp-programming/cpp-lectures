@@ -31,12 +31,14 @@ Nov. 26, 2026
 
 <br>
 
-## <font color = red>Resource Management (RAII)</mark>
+## <font color = red>Resource Management (RAII)</font>
 
 ---
+
 ![w:700](figs/lets-code.jpeg)
 
 ## <code>char* data{}</code>
 
 ---
+
 ![bg w:1100](figs/thank-you.png)
