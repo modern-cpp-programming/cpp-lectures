@@ -112,7 +112,7 @@ But an <font color = green>***array name*** </font> is <font color = red>**NOT**
 # Dynamic Memory Management (<mark>selection-sort.cpp</mark>)
 <br>
 
-## [new](https://en.cppreference.com/cpp/language/new)
+## [new/new[]](https://en.cppreference.com/cpp/language/new)
 
 ## [delete/delete[]](https://en.cppreference.com/cpp/language/delete)
 
